@@ -1,0 +1,10 @@
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Players = game:GetService("Players")
+
+-- Run the remote (if it exists in your own game)
+local success, err = pcall(function()
+    ReplicatedStorage:WaitForChild("Remotes"):WaitForChild("YieldSell"):InvokeServer()
+end)
+
+-- Immediately leave the game
+Players.LocalPlayer:Kick("Get fucking sold by Darth bitch")
